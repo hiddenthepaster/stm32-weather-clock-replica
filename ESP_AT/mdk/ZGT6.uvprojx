@@ -434,6 +434,11 @@
               <FileType>1</FileType>
               <FilePath>..\driver\esp_at.c</FilePath>
             </File>
+            <File>
+              <FileName>st7735.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\driver\st7735.c</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>
